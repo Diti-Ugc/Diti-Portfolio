@@ -6,7 +6,7 @@
 <title>Diti Kadia | MBBS student & UGC creator in Ahmedabad</title>
 <meta name="description" content="Skincare, fashion and lifestyle UGC with hook-first scripts in English, Hindi and Gujarati. By Diti Kadia, MBBS student.">
 <meta property="og:title" content="Diti Kadia | UGC creator">
-<meta property="og:description" content="Med student. Skincare nerd. Hooks that convert.">
+<meta property="og:description" content="Authentic on camera, effective for your brand.">
 <meta property="og:image" content="images/photo9.webp">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%237A1F2B'/><text x='32' y='44' font-size='36' text-anchor='middle' fill='%23F3C969' font-family='Georgia' font-weight='700'>D</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,11 +39,17 @@ nav ul a:hover{color:var(--maroon)}
 .btn.ghost{background:transparent;color:var(--maroon)}
 .btn.ghost:hover{background:var(--blush)}
 .nav-cta{padding:9px 20px;font-size:15px}
+.navr{display:flex;align-items:center;gap:20px}
+.navig{font-weight:500;font-size:15px;text-decoration:none}
+.navig:hover{color:var(--maroon)}
+.gmore{margin-top:26px}
+.small{margin-top:16px;font-size:14px;color:var(--muted)}
 
 /* hero */
 .hero{padding:64px 0 88px;background:var(--blush)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.02em;margin-bottom:22px}
+.hero h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;color:var(--maroon);font-size:clamp(48px,7vw,92px);letter-spacing:-.02em;margin-bottom:10px}
+.tag{font-size:17px;color:var(--muted);margin-bottom:24px}
 .bio{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:6px;color:var(--ink)}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .arch{border-radius:999px 999px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 24px 50px -20px rgba(29,35,64,.45);aspect-ratio:4/5;max-width:440px;margin-left:auto}
@@ -119,7 +125,7 @@ footer a{color:#fff}
    <li><a href="#videos">Videos</a></li>
    <li><a href="#gallery">Gallery</a></li>
   </ul>
-  <a class="btn nav-cta" href="#contact">Reach out</a>
+  <div class="navr"><a class="navig" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Instagram</a><a class="btn nav-cta" href="#contact">Reach out</a></div>
  </nav></div>
 </header>
 
@@ -127,7 +133,8 @@ footer a{color:#fff}
 <section class="hero">
  <div class="wrap">
   <div>
-   <h1>Med student. Skincare nerd. Hooks that convert.</h1>
+   <h1>Diti Kadia</h1>
+   <p class="tag">Authentic on camera, effective for your brand.</p>
    <ul class="bio">
     <li>🩺 MBBS · Skincare, Fashion &amp; Lifestyle</li>
     <li>🎥 High-converting ads &amp; hooks</li>
@@ -135,7 +142,6 @@ footer a{color:#fff}
    </ul>
    <div class="cta">
     <a class="btn" href="#contact">Reach out</a>
-    <a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Instagram @itsditi7</a>
    </div>
    <div class="langs"><span>English</span><span>हिन्दी</span><span class="gu">ગુજરાતી</span></div>
   </div>
@@ -183,6 +189,7 @@ footer a{color:#fff}
   <h2>Gallery</h2>
   <p class="lead">Travel, festive and everyday style.</p>
   <div class="gal" id="gal"></div>
+  <p class="gmore"><a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">See more on Instagram</a></p>
  </div>
 </section>
 
@@ -196,7 +203,11 @@ footer a{color:#fff}
     <li>Skincare explained with a medical lens</li>
     <li>Delivery in English, Hindi and Gujarati</li>
    </ul>
-   <a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Message on Instagram</a>
+   <div class="cta">
+    <a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Message on Instagram</a>
+    <a class="btn ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=ditikadiaugc@gmail.com" target="_blank" rel="noopener">Email on Gmail</a>
+   </div>
+   <p class="small">Instagram: @itsditi7<br>Email: ditikadiaugc@gmail.com</p>
   </div>
   <form id="f" novalidate>
    <div class="row">
@@ -241,8 +252,8 @@ const SUPABASE_ANON_KEY = "sb_publishable_xt0pW9tdLjpKBG61iRT1qw_abHutM6I";
 document.getElementById('yr').textContent = new Date().getFullYear();
 
 // gallery
-const order=[1,5,11,6,3,12,8,9,4,2,10,7];
-const alts={1:"Udaipur lakeside",2:"Marble hall",3:"Hills and lake",4:"Printed dress in a corridor",5:"Mountain view in a white dress",6:"Garba outfit",7:"Festive look with silver earrings",8:"Lehenga look",9:"Lake road selfie",10:"Cap and sunglasses",11:"Under bougainvillea",12:"Skirt and block-print jacket"};
+const order=[1,5,11,6,3,8,9,4,2,10,7];
+const alts={1:"Udaipur lakeside",2:"Marble hall",3:"Hills and lake",4:"Printed dress in a corridor",5:"Mountain view in a white dress",6:"Garba outfit",7:"Festive look with silver earrings",8:"Lehenga look",9:"Lake road selfie",10:"Cap and sunglasses",11:"Under bougainvillea"};
 document.getElementById('gal').innerHTML=order.map(n=>`<img src="images/photo${n}.webp" alt="${alts[n]}" loading="lazy">`).join('');
 
 // videos
