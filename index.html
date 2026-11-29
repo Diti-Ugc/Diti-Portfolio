@@ -234,8 +234,8 @@ footer a{color:#fff}
 // Video slots. Use a file in images/ OR paste a YouTube link. Leave "" for an empty slot.
 const VIDEOS = ["images/vid1.mp4","images/vid2.mp4","images/vid3.mp4","images/vid4.mp4"];
 // Supabase (fill in later)
-const SUPABASE_URL = "https://ogmbwvlyynsaairfbduc.supabase.co";      // e.g. https://abcd1234.supabase.co
-const SUPABASE_ANON_KEY = "sb_publishable_xt0pW9tdLjpKBG61iRT1qw_abHutM6I"; // the public anon key
+const SUPABASE_URL = "https://ogmbwvlyynsaairfbduc.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_xt0pW9tdLjpKBG61iRT1qw_abHutM6I";
 /* -------------------------------- */
 
 document.getElementById('yr').textContent = new Date().getFullYear();
@@ -272,11 +272,11 @@ f.addEventListener('submit',async e=>{
   btn.disabled=true;btn.textContent='Sending...';
   try{
     const r=await fetch(SUPABASE_URL+'/rest/v1/inquiries',{method:'POST',
-      headers:{'Content-Type':'application/json',apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY,Prefer:'return=minimal'},
+      headers:{'Content-Type':'application/json',apikey:SUPABASE_ANON_KEY,Prefer:'return=minimal'},
       body:JSON.stringify({name:d.name,brand:d.brand,email:d.email,type:d.type,budget:d.budget||null,deadline:d.deadline||null,message:d.message})});
-    if(!r.ok) throw 0;
+    if(!r.ok){console.error('Supabase',r.status,await r.text());throw r.status;}
     f.reset();msg.className='ok';msg.textContent="Thanks! Your message is in, and I'll get back to you soon.";
-  }catch{msg.className='err';msg.textContent='Something went wrong. Please email ditikadiaugc@gmail.com instead.';}
+  }catch(err){console.error(err);msg.className='err';msg.textContent='Something went wrong'+(typeof err==='number'?' (error '+err+')':'')+'. Please email ditikadiaugc@gmail.com instead.';}
   btn.disabled=false;btn.textContent='Send message';
 });
 </script>
