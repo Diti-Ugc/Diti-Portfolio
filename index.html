@@ -1,1 +1,284 @@
-Comming Soon
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diti Kadia | MBBS student & UGC creator in Ahmedabad</title>
+<meta name="description" content="Skincare, fashion and lifestyle UGC with hook-first scripts in English, Hindi and Gujarati. By Diti Kadia, MBBS student.">
+<meta property="og:title" content="Diti Kadia | UGC creator">
+<meta property="og:description" content="Med student. Skincare nerd. Hooks that convert.">
+<meta property="og:image" content="images/photo9.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%237A1F2B'/><text x='32' y='44' font-size='36' text-anchor='middle' fill='%23F3C969' font-family='Georgia' font-weight='700'>D</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&family=Noto+Sans+Gujarati:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#7A1F2B;--navy:#1D2340;--mustard:#E0A526;--blush:#F7ECE8;--paper:#FFFFFF;--ink:#2A2A33;--muted:#6B6670;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;color:var(--navy);line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:14px;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:40px}
+.band{height:14px;background:repeating-linear-gradient(90deg,var(--maroon) 0 18px,var(--mustard) 18px 24px,var(--navy) 24px 42px,var(--blush) 42px 48px)}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eee}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Bricolage Grotesque';font-weight:800;font-size:22px;color:var(--maroon);text-decoration:none}
+nav ul{display:flex;gap:30px;list-style:none;padding:0}
+nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+nav ul a:hover{color:var(--maroon)}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--maroon);background:var(--maroon);color:#fff;cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#5f1520}
+.btn.ghost{background:transparent;color:var(--maroon)}
+.btn.ghost:hover{background:var(--blush)}
+.nav-cta{padding:9px 20px;font-size:15px}
+
+/* hero */
+.hero{padding:64px 0 88px;background:var(--blush)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.02em;margin-bottom:22px}
+.bio{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:6px;color:var(--ink)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.arch{border-radius:999px 999px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 24px 50px -20px rgba(29,35,64,.45);aspect-ratio:4/5;max-width:440px;margin-left:auto}
+.arch img{width:100%;height:100%;object-fit:cover}
+.langs{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.langs span{background:#fff;border:1px solid #e6d6d0;border-radius:999px;padding:5px 16px;font-size:14px;font-weight:500}
+
+/* about + services */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
+.about p+p{margin-top:14px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc div{padding:28px;border-radius:var(--r);background:var(--blush)}
+.svc h3{font-size:22px;margin-bottom:8px}
+.svc p{font-size:15.5px;color:#4b4650}
+.svc .hot{background:var(--navy);grid-column:span 2}
+.svc .hot h3,.svc .hot p{color:#fff}
+.svc .hot h3{color:var(--mustard)}
+
+/* videos */
+.vids{background:var(--navy)}
+.vids h2{color:#fff}.vids .lead{color:#c9cbe0}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.vslot{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:#2a3158;position:relative;display:grid;place-items:center;text-align:center;color:#aab0d6;border:2px dashed #4a5388;font-size:15px}
+.vslot video,.vslot iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+.vslot.filled{border:0}
+
+/* gallery */
+.gal{columns:3;column-gap:18px}
+.gal img{width:100%;border-radius:18px;margin-bottom:18px;break-inside:avoid}
+
+/* contact */
+.contact{background:var(--blush)}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.why{list-style:none;padding:0;display:grid;gap:14px;margin:22px 0 28px}
+.why li{padding-left:28px;position:relative}
+.why li:before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;background:var(--mustard);border-radius:50%}
+form{background:#fff;padding:34px;border-radius:var(--r);display:grid;gap:16px;box-shadow:0 20px 40px -24px rgba(29,35,64,.35)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px;color:var(--navy)}
+input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid #ddd;border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--maroon);outline:none}
+textarea{min-height:120px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#msg{font-weight:600;min-height:24px}
+.ok{color:#1b7a46}.err{color:#b3261e}
+footer{background:var(--navy);color:#c9cbe0;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+
+@media (max-width:900px){
+ section{padding:64px 0}
+ nav ul{display:none}
+ .hero .wrap,.about,.cgrid{grid-template-columns:1fr;gap:36px}
+ .arch{margin:0 auto}
+ .svc{grid-template-columns:1fr}.svc .hot{grid-column:auto}
+ .vgrid{grid-template-columns:repeat(2,1fr);gap:14px}
+ .gal{columns:2;column-gap:12px}.gal img{margin-bottom:12px}
+ .row{grid-template-columns:1fr}
+ body{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap"><nav>
+  <a class="logo" href="#top">Diti Kadia</a>
+  <ul>
+   <li><a href="#about">About</a></li>
+   <li><a href="#work">What I do</a></li>
+   <li><a href="#videos">Videos</a></li>
+   <li><a href="#gallery">Gallery</a></li>
+  </ul>
+  <a class="btn nav-cta" href="#contact">Reach out</a>
+ </nav></div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Med student. Skincare nerd. Hooks that convert.</h1>
+   <ul class="bio">
+    <li>🩺 MBBS · Skincare, Fashion &amp; Lifestyle</li>
+    <li>🎥 High-converting ads &amp; hooks</li>
+    <li>📍 Ahmedabad</li>
+   </ul>
+   <div class="cta">
+    <a class="btn" href="#contact">Reach out</a>
+    <a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Instagram @itsditi7</a>
+   </div>
+   <div class="langs"><span>English</span><span>हिन्दी</span><span class="gu">ગુજરાતી</span></div>
+  </div>
+  <div class="arch"><img src="images/photo9.webp" alt="Diti Kadia smiling by the lake in Udaipur"></div>
+ </div>
+</section>
+<div class="band"></div>
+
+<section id="about">
+ <div class="wrap about">
+  <img src="images/photo2.webp" alt="Diti Kadia in a white marble hall" loading="lazy">
+  <div>
+   <h2>Hi, I'm Diti.</h2>
+   <p>I'm an MBBS student in Ahmedabad who makes UGC for brands. I write my own scripts, so every video starts with a hook that makes people stop scrolling.</p>
+   <p>Because I study medicine, my skincare content explains what ingredients actually do. Brands get honest, clear videos that viewers trust.</p>
+   <p>I create in English, Hindi and Gujarati, so your product can speak to people in the language they use every day.</p>
+  </div>
+ </div>
+</section>
+
+<section id="work" style="background:#fff;padding-top:0">
+ <div class="wrap">
+  <h2>What I do</h2>
+  <p class="lead">Short-form content made to sell, shot on my phone with real lighting and a real voice.</p>
+  <div class="svc">
+   <div class="hot"><h3>Ad scripts &amp; hooks</h3><p>Hook-first scripts written for your product and your audience, in English, Hindi or Gujarati. You can hire me for the script alone or the full video.</p></div>
+   <div><h3>Skincare</h3><p>Routines, ingredient explainers and product reviews with a medical view.</p></div>
+   <div><h3>Fashion</h3><p>Everyday, ethnic and festive looks, styled and shot for reels.</p></div>
+   <div><h3>Lifestyle</h3><p>Day-in-the-life and product-in-use videos that feel natural.</p></div>
+   <div><h3>Travel &amp; makeup</h3><p>Destination reels and makeup looks, shared on request.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="videos" class="vids">
+ <div class="wrap">
+  <h2>Recent work</h2>
+  <p class="lead">A few videos that show my style.</p>
+  <div class="vgrid" id="vgrid"></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap">
+  <h2>Gallery</h2>
+  <p class="lead">Travel, festive and everyday style.</p>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap cgrid">
+  <div>
+   <h2>Let's work together</h2>
+   <p class="lead" style="margin-bottom:0">Tell me about your brand and what you need. I read every message and reply by email.</p>
+   <ul class="why">
+    <li>Hook-first scripts and ad-style videos</li>
+    <li>Skincare explained with a medical lens</li>
+    <li>Delivery in English, Hindi and Gujarati</li>
+   </ul>
+   <a class="btn ghost" href="https://instagram.com/itsditi7" target="_blank" rel="noopener">Message on Instagram</a>
+  </div>
+  <form id="f" novalidate>
+   <div class="row">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Brand or company<input name="brand" required autocomplete="organization"></label>
+   </div>
+   <label>Email<input type="email" name="email" required autocomplete="email"></label>
+   <div class="row">
+    <label>Type of collaboration
+     <select name="type" required>
+      <option value="">Choose one</option>
+      <option>UGC video</option><option>Ad / hook scripting</option><option>Reel</option><option>Travel</option><option>Other</option>
+     </select></label>
+    <label>Budget (optional)<input name="budget" placeholder="e.g. ₹10,000"></label>
+   </div>
+   <label>Deadline (optional)<input type="date" name="deadline"></label>
+   <label>Message<textarea name="message" required></textarea></label>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <button class="btn" type="submit" id="send">Send message</button>
+   <p id="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© <span id="yr"></span> Diti Kadia · Ahmedabad</span>
+  <span><a href="mailto:ditikadiaugc@gmail.com">ditikadiaugc@gmail.com</a> · <a href="https://instagram.com/itsditi7" target="_blank" rel="noopener">@itsditi7</a></span>
+ </div>
+</footer>
+
+<script>
+/* ---------- EDIT THESE ---------- */
+// Video slots. Use a file in images/ OR paste a YouTube link. Leave "" for an empty slot.
+const VIDEOS = ["images/vid1.mp4","images/vid2.mp4","images/vid3.mp4","images/vid4.mp4"];
+// Supabase (fill in later)
+const SUPABASE_URL = "";      // e.g. https://abcd1234.supabase.co
+const SUPABASE_ANON_KEY = ""; // the public anon key
+/* -------------------------------- */
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// gallery
+const order=[1,5,11,6,3,12,8,9,4,2,10,7];
+const alts={1:"Udaipur lakeside",2:"Marble hall",3:"Hills and lake",4:"Printed dress in a corridor",5:"Mountain view in a white dress",6:"Garba outfit",7:"Festive look with silver earrings",8:"Lehenga look",9:"Lake road selfie",10:"Cap and sunglasses",11:"Under bougainvillea",12:"Skirt and block-print jacket"};
+document.getElementById('gal').innerHTML=order.map(n=>`<img src="images/photo${n}.webp" alt="${alts[n]}" loading="lazy">`).join('');
+
+// videos
+const grid=document.getElementById('vgrid');
+VIDEOS.forEach((src,i)=>{
+  const d=document.createElement('div');d.className='vslot';
+  const empty=()=>{d.className='vslot';d.innerHTML=`<span>Video ${i+1}<br>coming soon</span>`};
+  const yt=src.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);
+  if(yt){d.classList.add('filled');d.innerHTML=`<iframe src="https://www.youtube.com/embed/${yt[1]}" title="Video ${i+1}" allowfullscreen loading="lazy"></iframe>`}
+  else if(src){
+    d.classList.add('filled');
+    const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';
+    v.src=src+'#t=0.1';v.onerror=empty;d.appendChild(v);
+  } else empty();
+  grid.appendChild(d);
+});
+
+// form
+const f=document.getElementById('f'),msg=document.getElementById('msg'),btn=document.getElementById('send');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();msg.className='';msg.textContent='';
+  const d=Object.fromEntries(new FormData(f));
+  if(d.website) return;                       // spam trap
+  if(!d.name||!d.brand||!d.email||!d.type||!d.message||!/^\S+@\S+\.\S+$/.test(d.email)){
+    msg.className='err';msg.textContent='Please fill in name, brand, a valid email, collaboration type and message.';return;}
+  if(!SUPABASE_URL){msg.className='err';msg.textContent='The form is not connected yet. Please email ditikadiaugc@gmail.com.';return;}
+  btn.disabled=true;btn.textContent='Sending...';
+  try{
+    const r=await fetch(SUPABASE_URL+'/rest/v1/inquiries',{method:'POST',
+      headers:{'Content-Type':'application/json',apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY,Prefer:'return=minimal'},
+      body:JSON.stringify({name:d.name,brand:d.brand,email:d.email,type:d.type,budget:d.budget||null,deadline:d.deadline||null,message:d.message})});
+    if(!r.ok) throw 0;
+    f.reset();msg.className='ok';msg.textContent="Thanks! Your message is in, and I'll get back to you soon.";
+  }catch{msg.className='err';msg.textContent='Something went wrong. Please email ditikadiaugc@gmail.com instead.';}
+  btn.disabled=false;btn.textContent='Send message';
+});
+</script>
+</body>
+</html>
