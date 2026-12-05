@@ -123,6 +123,10 @@ footer a{color:#fff}
  body{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+img,video{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#shade{position:fixed;inset:0;background:#111;color:#fff;z-index:9999;display:none;align-items:center;justify-content:center;font:600 18px Figtree,sans-serif;text-align:center;padding:24px}
+#shade.on{display:flex}
+@media print{body{display:none!important}}
 </style>
 </head>
 <body>
@@ -284,7 +288,7 @@ VIDEOS.forEach((src,i)=>{
   }else if(src){
     slot.classList.add('filled');
     const v=document.createElement('video');
-    v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;
+    v.playsInline=true;v.preload='metadata';v.disablePictureInPicture=true;v.disableRemotePlayback=true;
     v.setAttribute('controlslist','nodownload noremotelayback');
     v.addEventListener('contextmenu',e=>e.preventDefault());
     const bar=document.createElement('div');bar.className='vbar';
@@ -308,6 +312,20 @@ VIDEOS.forEach((src,i)=>{
 document.addEventListener('click',()=>document.querySelectorAll('.smenu').forEach(m=>m.hidden=true));
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseAll()});
 addEventListener('pagehide',()=>pauseAll());
+
+// ---- protection (deters casual saving; cannot block screenshots or screen recording) ----
+const shade=document.createElement('div');shade.id='shade';shade.textContent='Content hidden while this tab is in the background';document.body.appendChild(shade);
+document.addEventListener('visibilitychange',()=>{
+  shade.classList.toggle('on',document.hidden);
+  if(document.hidden) pauseAll();
+});
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{
+  if(!(e.ctrlKey||e.metaKey)) return;
+  const k=e.key.toLowerCase();
+  if(['s','u','p'].includes(k) || (e.shiftKey && ['s','i','j','c'].includes(k))) e.preventDefault();
+});
 
 // form
 const f=document.getElementById('f'),msg=document.getElementById('msg'),btn=document.getElementById('send');
